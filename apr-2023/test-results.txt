@@ -1,0 +1,12 @@
+Local execution, December 2026
+Command: python -m unittest -v
+test_baseline ... ok
+test_historical_fcf ... ok
+test_invalid_decline ... ok
+test_moderate ... ok
+test_negative_capex ... ok
+test_severe ... ok
+test_source_periods ... ok
+
+Ran 7 tests
+OK
