@@ -1,0 +1,15 @@
+Local Python execution, December 2026
+Command: python -m unittest -v
+
+test_binomial ... ok
+test_boundaries ... ok
+test_growth ... ok
+test_interval ... ok
+test_invalid_counts ... ok
+test_invalid_probability ... ok
+test_invalid_revenue ... ok
+test_misses ... ok
+test_periods ... ok
+
+Ran 9 tests
+OK
