@@ -1,0 +1,13 @@
+Local test run (December 2026)
+Command: python -m unittest discover -s tests -v
+
+test_2023_free_cash_flow ... ok
+test_cagr ... ok
+test_first_growth_missing ... ok
+test_growth ... ok
+test_invalid_cagr ... ok
+test_margin ... ok
+test_years ... ok
+
+Ran 7 tests
+OK

@@ -11,6 +11,8 @@ This is an independent learning project for a business and quantitative computin
 - Revenue increased in 2022, but net income fell from $76.033 billion to $59.972 billion. Higher sales do not automatically mean higher profits.
 - Free cash flow, defined here as operating cash flow less cash purchases of property and equipment, reached $69.495 billion in 2023.
 
+![Annual revenue](outputs/revenue.svg)
+
 ## Run the analysis
 
 Use Python 3.10 or later from the repository root:
@@ -22,6 +24,18 @@ python -m unittest discover -s tests -v
 ```
 
 The script reads the financial data and generates a metrics CSV and three PNG charts in the outputs folder.
+
+## Project files
+
+- [Research report](REPORT.md)
+- [Original financial figures](data/financials.csv)
+- [Source filings and data dictionary](SOURCES.md)
+- [Python analysis](analysis.py)
+- [Calculation results](outputs/metrics.csv)
+- [Profit margins](outputs/margins.svg) and [cash flow](outputs/cash_flow.svg)
+- [Tests](tests/test_analysis.py) and [local test results](outputs/test-results.txt)
+
+The published charts are SVG versions of the same data. Run the Python script to regenerate PNG charts.
 
 ## Scope and authorship
 
