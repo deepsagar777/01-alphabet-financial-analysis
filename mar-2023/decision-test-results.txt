@@ -1,0 +1,11 @@
+Local execution: December 2026
+Command: python -m unittest -v test_decision_model
+
+test_baseline ... ok
+test_invalid ... ok
+test_pilot ... ok
+test_scaled ... ok
+test_stress ... ok
+
+Ran 5 tests
+OK
