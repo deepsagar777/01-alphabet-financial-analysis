@@ -1,0 +1,6 @@
+id,project,cost,base_npv,stress_npv
+A,Infrastructure efficiency,900,330,180
+B,Process automation,500,200,120
+C,Research pilot,800,420,-50
+D,Service reliability,600,160,150
+E,Marketing experiment,400,170,-20

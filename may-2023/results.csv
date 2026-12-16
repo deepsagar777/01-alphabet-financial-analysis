@@ -1,0 +1,9 @@
+budget,objective,projects,cost,base_npv,stress_npv
+1000,base,C,800,420,-50
+1000,robust,A,900,330,180
+1500,base,B+C,1300,620,70
+1500,robust,A+D,1500,490,330
+2000,base,B+C+E,1700,790,50
+2000,robust,A+B+D,2000,690,450
+2500,base,A+B+C,2200,950,250
+2500,robust,A+B+D,2000,690,450

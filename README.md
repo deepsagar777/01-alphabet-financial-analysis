@@ -45,6 +45,8 @@ The published charts are SVG versions of the same data. Run the Python script to
 
 - [April 2023 — Cash flow and capital investment](apr-2023/README.md): quarterly cash-flow analysis and a practical investment stress test.
 
+- [May 2023 — Capital allocation under uncertainty](may-2023/README.md): binary optimization and a practical investment-selection case.
+
 ## Scope and authorship
 
 Six annual observations are enough for a descriptive exercise, not for a credible machine-learning forecast or a causal study. The project does not claim an affiliation with Alphabet or any university. This initial version was prepared with AI assistance. The portfolio owner should reproduce the analysis, verify the inputs and explain the methods before presenting it as evidence of personal skills.

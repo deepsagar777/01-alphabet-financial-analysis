@@ -1,0 +1,17 @@
+Local execution in December 2026
+Command: python -m unittest -v
+
+test_all_subsets (test_optimize.OptimizationTests.test_all_subsets) ... ok
+test_bad_mode (test_optimize.OptimizationTests.test_bad_mode) ... ok
+test_base (test_optimize.OptimizationTests.test_base) ... ok
+test_duplicate (test_optimize.OptimizationTests.test_duplicate) ... ok
+test_feasibility (test_optimize.OptimizationTests.test_feasibility) ... ok
+test_negative_budget (test_optimize.OptimizationTests.test_negative_budget) ... ok
+test_no_bad_investment (test_optimize.OptimizationTests.test_no_bad_investment) ... ok
+test_robust (test_optimize.OptimizationTests.test_robust) ... ok
+test_zero_budget (test_optimize.OptimizationTests.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
