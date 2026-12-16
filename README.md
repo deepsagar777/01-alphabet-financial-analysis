@@ -37,6 +37,10 @@ The script reads the financial data and generates a metrics CSV and three PNG ch
 
 The published charts are SVG versions of the same data. Run the Python script to regenerate PNG charts.
 
+## Historical research notes
+
+- [February 2023 — Alphabet business segment review](feb-2023/README.md): a retrospective study using only information available by 28 February 2023.
+
 ## Scope and authorship
 
 Six annual observations are enough for a descriptive exercise, not for a credible machine-learning forecast or a causal study. The project does not claim an affiliation with Alphabet or any university. This initial version was prepared with AI assistance. The portfolio owner should reproduce the analysis, verify the inputs and explain the methods before presenting it as evidence of personal skills.
