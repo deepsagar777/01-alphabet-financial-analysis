@@ -1,0 +1,16 @@
+Local execution in December 2026
+Command: python -m unittest -v
+
+test_baselines (test_analysis.ForecastTests.test_baselines) ... ok
+test_constant (test_analysis.ForecastTests.test_constant) ... ok
+test_data (test_analysis.ForecastTests.test_data) ... ok
+test_exact_line (test_analysis.ForecastTests.test_exact_line) ... ok
+test_holdout (test_analysis.ForecastTests.test_holdout) ... ok
+test_no_future_leakage (test_analysis.ForecastTests.test_no_future_leakage) ... ok
+test_scores (test_analysis.ForecastTests.test_scores) ... ok
+test_short_history (test_analysis.ForecastTests.test_short_history) ... ok
+test_short_trend (test_analysis.ForecastTests.test_short_trend) ... ok
+
+Ran 9 tests in 0.001s
+
+OK

@@ -49,6 +49,8 @@ The published charts are SVG versions of the same data. Run the Python script to
 
 - [June 2023 — Revenue growth, statistics and probability](jun-2023/README.md): descriptive statistics, uncertainty and a revenue-risk review.
 
+- [July 2023 — Regression and predictive business analytics](jul-2023/README.md): chronological forecast evaluation against simple baselines.
+
 ## Scope and authorship
 
 Six annual observations are enough for a descriptive exercise, not for a credible machine-learning forecast or a causal study. The project does not claim an affiliation with Alphabet or any university. This initial version was prepared with AI assistance. The portfolio owner should reproduce the analysis, verify the inputs and explain the methods before presenting it as evidence of personal skills.
