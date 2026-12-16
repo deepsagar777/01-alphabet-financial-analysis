@@ -1,0 +1,12 @@
+Local execution in December 2026
+Command: python -m unittest -v
+
+test_bad_income ... ok
+test_bad_year ... ok
+test_bridge ... ok
+test_operating_margin ... ok
+test_rd_ratio ... ok
+test_total_cost ... ok
+
+Ran 6 tests
+OK
