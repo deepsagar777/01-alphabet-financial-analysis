@@ -24,6 +24,22 @@ Cloud revenue grew from $13.059 billion in 2020 to $26.280 billion in 2022. In 2
 
 The Cloud business was still making an operating loss. Its loss narrowed from $3.099 billion in 2021 to $2.968 billion in 2022. The negative operating margin improved, but growth alone did not establish profitability. Google Services remained the principal source of operating income.
 
+## Visual results
+
+![Google Cloud revenue](charts/cloud-revenue.svg)
+
+![Google Cloud operating margin](charts/cloud-margin.svg)
+
+## Financial calculations and supporting files
+
+- [Detailed methodology and worked calculations](METHODS.md)
+- [Original segment figures](segments.csv)
+- [Derived metrics](metrics.csv)
+- [Python implementation](analysis.py)
+- [Automated test suite](test_analysis.py)
+
+These files form one reproducible exercise. Run `python analysis.py` and `python -m unittest -v` from this directory. The checked-in SVG charts are static visual summaries of the same input and calculated margins.
+
 ## What the figures cannot tell us
 
 The segment reporting basis is the one published in February 2023. Later reallocations may change comparisons. Three annual observations do not support reliable forecasting, and the figures cannot isolate the contribution of AI. This is a descriptive study, not investment advice.
