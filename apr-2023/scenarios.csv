@@ -1,0 +1,5 @@
+scenario,ocf_decline_pct,additional_capex_usd_millions,fcf_usd_millions,headroom_usd_millions
+baseline,0,0,17220,2220
+planned investment,0,1000,16220,1220
+moderate stress,5,1000,15044.55,44.55
+severe stress,10,2000,12869.10,-2130.90
