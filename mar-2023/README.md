@@ -26,6 +26,16 @@ Cost of revenue accounted for the largest absolute increase ($15.264 billion). R
 
 Operating margin fell by about 4.09 percentage points. The distinction between a percentage change and a percentage-point change is important here.
 
+## Real-world problem and proposed solution
+
+The financial analysis identifies a margin problem. The [business case](BUSINESS_CASE.md) takes the next step: it proposes controlled cost-saving trials, protects the R&D budget in the model, and tests what happens if revenue falls.
+
+- [Decision model](decision_model.py)
+- [Scenario results](scenarios.csv)
+- [Five scenario tests](test_decision_model.py) and [local execution record](decision-test-results.txt)
+
+The proposed savings are hypothetical. They are not actual Alphabet results or internal plans.
+
 ## Files and reproducibility
 
 - [Original cost data](costs.csv)
